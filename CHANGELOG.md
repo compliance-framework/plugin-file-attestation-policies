@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/compliance-framework/plugin-file-attestation-policies/compare/v0.2.2...v0.2.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#15](https://github.com/compliance-framework/plugin-file-attestation-policies/issues/15)) ([c9fdbad](https://github.com/compliance-framework/plugin-file-attestation-policies/commit/c9fdbad5c153b640a99382a43eaeef585f28308d))
+
 ## [0.2.2](https://github.com/compliance-framework/plugin-file-attestation-policies/compare/v0.2.1...v0.2.2) (2026-12-02)
 
 
